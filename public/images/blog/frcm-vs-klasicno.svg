@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="FRCM vs klasično ojačanje">
+  <defs><linearGradient id="b2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16324b"/><stop offset="1" stop-color="#0d1f2d"/></linearGradient></defs>
+  <rect width="1200" height="675" fill="url(#b2)"/>
+  <g stroke="#2f5170" stroke-width="1" opacity="0.4"><path d="M0 90 H1200 M0 180 H1200 M0 270 H1200 M0 360 H1200 M0 450 H1200 M0 540 H1200 M150 0 V675 M300 0 V675 M450 0 V675 M600 0 V675 M750 0 V675 M900 0 V675 M1050 0 V675"/></g>
+  <g transform="translate(730,150)">
+    <path d="M-10 400 H400" stroke="#a8c8e8" stroke-width="2"/>
+    <rect x="0" y="270" width="72" height="130" fill="none" stroke="#a8c8e8" stroke-width="1.8"/>
+    <rect x="100" y="185" width="72" height="215" fill="none" stroke="#a8c8e8" stroke-width="1.8"/>
+    <rect x="200" y="60" width="72" height="340" fill="#6598c7" stroke="#a8c8e8" stroke-width="1.8"/>
+    <rect x="300" y="150" width="72" height="250" fill="none" stroke="#a8c8e8" stroke-width="1.8"/>
+    <text x="236" y="44" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="22" font-weight="800" fill="#8fb8de">FRCM</text>
+  </g>
+  <g transform="translate(90,175)" font-family="'Segoe UI', Arial, sans-serif">
+    <rect width="4" height="46" fill="#6598c7"/>
+    <text x="20" y="32" font-size="20" font-weight="600" letter-spacing="4" fill="#8fb8de">USPOREDBA</text>
+    <text x="0" y="130" font-size="56" font-weight="800" fill="#fff">FRCM VS.</text>
+    <text x="0" y="196" font-size="56" font-weight="800" fill="#fff">KLASIČNO</text>
+    <text x="0" y="262" font-size="56" font-weight="800" fill="#8fb8de">OJAČANJE</text>
+    <text x="0" y="326" font-size="25" font-weight="500" fill="#c3d7e9">Beton, čelik ili FRCM za obnovu?</text>
+  </g>
+</svg>

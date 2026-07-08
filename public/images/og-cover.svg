@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="FRCM ojačanje zidova — OTM">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16324b"/>
+      <stop offset="1" stop-color="#0d1f2d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <!-- blueprint mreža -->
+  <g stroke="#2f5170" stroke-width="1" opacity="0.5">
+    <path d="M0 46 H1200 M0 92 H1200 M0 138 H1200 M0 184 H1200 M0 230 H1200 M0 276 H1200 M0 322 H1200 M0 368 H1200 M0 414 H1200 M0 460 H1200 M0 506 H1200 M0 552 H1200 M0 598 H1200"/>
+    <path d="M46 0 V630 M92 0 V630 M138 0 V630 M184 0 V630 M230 0 V630 M276 0 V630 M322 0 V630 M368 0 V630 M414 0 V630 M460 0 V630 M506 0 V630 M552 0 V630 M598 0 V630 M644 0 V630 M690 0 V630 M736 0 V630 M782 0 V630 M828 0 V630 M874 0 V630 M920 0 V630 M966 0 V630 M1012 0 V630 M1058 0 V630 M1104 0 V630 M1150 0 V630"/>
+  </g>
+  <!-- blueprint pročelje s FRCM mrežom -->
+  <g fill="none" stroke="#a8c8e8" stroke-width="1.6" transform="translate(760,150)">
+    <path d="M0 90 L140 0 L280 90"/>
+    <rect x="24" y="90" width="232" height="300"/>
+    <rect x="52" y="130" width="54" height="60"/>
+    <rect x="176" y="130" width="54" height="60"/>
+    <rect x="112" y="270" width="56" height="120"/>
+    <g stroke-width="1" opacity="0.6">
+      <path d="M24 130 H256 M24 170 H256 M24 210 H256 M24 250 H256 M24 290 H256 M24 330 H256 M24 370 H256"/>
+      <path d="M64 90 V390 M104 90 V390 M140 90 V390 M176 90 V390 M216 90 V390"/>
+    </g>
+    <path d="M290 0 V390" opacity="0.5"/>
+    <path d="M284 0 H296 M284 90 H296 M284 390 H296"/>
+  </g>
+  <!-- tekst -->
+  <g transform="translate(80,140)" font-family="'Segoe UI', Arial, sans-serif">
+    <text x="0" y="0" font-size="24" font-weight="700" letter-spacing="6" fill="#8fb8de">OTM · SOLUTIONS GRADNJA</text>
+    <text x="0" y="96" font-size="64" font-weight="800" fill="#ffffff" letter-spacing="1">FRCM OJAČANJE</text>
+    <text x="0" y="168" font-size="64" font-weight="800" fill="#8fb8de" letter-spacing="1">ZIDOVA</text>
+    <text x="0" y="238" font-size="28" font-weight="500" fill="#c3d7e9">Potresna obnova i samoobnova</text>
+    <text x="0" y="278" font-size="28" font-weight="500" fill="#c3d7e9">kuća — Sisak i Zagreb</text>
+    <g transform="translate(0,320)">
+      <rect width="4" height="52" fill="#6598c7"/>
+      <text x="22" y="24" font-size="20" font-weight="600" fill="#a8c8e8">Bez rušenja · tanak sloj ~12 mm</text>
+      <text x="22" y="50" font-size="20" font-weight="600" fill="#a8c8e8">CE / ETA certificirani sustav</text>
+    </g>
+  </g>
+</svg>

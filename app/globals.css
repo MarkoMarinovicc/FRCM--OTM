@@ -1,0 +1,180 @@
+/* ============================================================
+   OTM FRCM — dizajn sustav (usklađen s glavnom stranicom)
+   Blueprint / arhitektonski stil: čelično-plava paleta,
+   Syne (naslovi, verzal) + Poppins (UI/tekst), pravokutni elementi.
+   ============================================================ */
+
+:root {
+  /* Paleta preuzeta s otm-solutions-gradnja.com */
+  --c-page: #c3d7e9;        /* svijetlo čelično-plava — pozadina */
+  --c-page-2: #b6cde2;      /* nešto tamnija za izmjenu sekcija */
+  --c-blue: #6598c7;        /* srednja plava — akcent/paneli */
+  --c-blue-600: #4f82b3;
+  --c-navy: #16324b;        /* blueprint tamno-plava (paneli/hero) */
+  --c-navy-2: #0d1f2d;      /* najtamnija — tekst */
+  --c-ink: #0d1f2d;
+  --c-light: #f0f0f0;
+  --c-white: #ffffff;
+  --c-line: rgba(13, 31, 45, 0.14);
+  --c-line-strong: rgba(13, 31, 45, 0.28);
+  --c-text: #17303f;
+  --c-muted: #4a6172;
+  --c-muted-light: #b9cfe2;
+
+  /* Blueprint linije (na tamnoj podlozi) */
+  --bp-line: rgba(160, 196, 228, 0.5);
+  --bp-line-soft: rgba(160, 196, 228, 0.16);
+
+  --font-syne: var(--font-syne-var), 'Segoe UI', system-ui, sans-serif;
+  --font-poppins: var(--font-poppins-var), 'Segoe UI', system-ui, sans-serif;
+
+  /* Pravokutni stil — bez zaobljenja (kao glavna stranica) */
+  --radius: 0px;
+  --radius-lg: 0px;
+  --shadow-sm: 0 1px 2px rgba(13, 31, 45, 0.08), 0 2px 8px rgba(13, 31, 45, 0.06);
+  --shadow-md: 0 10px 30px rgba(13, 31, 45, 0.12);
+  --shadow-lg: 0 26px 60px rgba(13, 31, 45, 0.22);
+
+  --maxw: 1200px;
+  --gutter: clamp(20px, 5vw, 52px);
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; overflow-x: clip; }
+
+body {
+  margin: 0;
+  font-family: var(--font-poppins);
+  color: var(--c-text);
+  background: var(--c-page);
+  line-height: 1.7;
+  font-size: 17px;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-syne);
+  color: var(--c-ink);
+  line-height: 1.1;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  margin: 0 0 0.5em;
+  font-weight: 700;
+}
+
+h1 { font-size: clamp(2.1rem, 5vw, 3.7rem); }
+h2 { font-size: clamp(1.7rem, 3.6vw, 2.7rem); }
+h3 { font-size: clamp(1.15rem, 2.1vw, 1.45rem); letter-spacing: 0.02em; }
+
+p { margin: 0 0 1.1em; }
+
+a { color: var(--c-blue-600); text-decoration: none; }
+a:hover { color: var(--c-navy); }
+
+img, svg { max-width: 100%; height: auto; display: block; }
+
+/* Layout helpers ------------------------------------------------ */
+.container { width: 100%; max-width: var(--maxw); margin-inline: auto; padding-inline: var(--gutter); }
+
+.section { padding-block: clamp(56px, 8vw, 108px); }
+.section--soft { background: var(--c-page-2); }
+.section--white { background: var(--c-white); }
+.section--navy {
+  background: var(--c-navy);
+  color: #d6e4f1;
+  position: relative;
+  overflow: hidden;
+}
+.section--navy h2, .section--navy h3 { color: #fff; }
+/* ...ali bijele kartice unutar tamne sekcije zadržavaju tamne naslove */
+.section--navy .card h2, .section--navy .card h3 { color: var(--c-ink); }
+
+.eyebrow {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-family: var(--font-poppins);
+  font-size: 0.8rem; font-weight: 600; letter-spacing: 0.22em;
+  text-transform: uppercase; color: var(--c-blue-600);
+  margin-bottom: 16px;
+}
+.eyebrow::before { content: ''; width: 26px; height: 2px; background: var(--c-blue); }
+.section--navy .eyebrow { color: #8fb8de; }
+.section--navy .eyebrow::before { background: #8fb8de; }
+
+.lead { font-size: clamp(1.02rem, 1.5vw, 1.2rem); color: var(--c-muted); max-width: 62ch; }
+.section--navy .lead { color: #b9cfe2; }
+
+.center { text-align: center; }
+.center .lead { margin-inline: auto; }
+.center .eyebrow { justify-content: center; }
+
+/* Buttons — pravokutni, verzal ---------------------------------- */
+.btn {
+  --btn-bg: var(--c-navy);
+  --btn-fg: #fff;
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  padding: 16px 34px; border-radius: 0;
+  font-family: var(--font-poppins); font-weight: 600; font-size: 0.9rem;
+  letter-spacing: 0.08em; text-transform: uppercase; line-height: 1;
+  background: var(--btn-bg); color: var(--btn-fg);
+  border: 2px solid var(--btn-bg); cursor: pointer;
+  transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+  white-space: nowrap;
+}
+.btn svg { width: 18px; height: 18px; }
+.btn--lg { padding: 19px 40px; font-size: 0.95rem; }
+.btn--primary { --btn-bg: var(--c-navy); }
+.btn--primary:hover { background: var(--c-blue-600); border-color: var(--c-blue-600); color: #fff; }
+.btn--light { --btn-bg: #fff; --btn-fg: var(--c-navy); border-color: #fff; }
+.btn--light:hover { background: transparent; color: #fff; border-color: #fff; }
+.btn--ghost { --btn-bg: transparent; --btn-fg: var(--c-navy); border-color: var(--c-line-strong); }
+.btn--ghost:hover { background: var(--c-navy); color: #fff; border-color: var(--c-navy); }
+/* Ghost gumbi na tamnoj podlozi (hero, navy sekcije, CTA traka) — svijetli obrub i tekst */
+.section--navy .btn--ghost,
+.hero .btn--ghost,
+.cta-band .btn--ghost { --btn-fg: #fff; border-color: rgba(255, 255, 255, 0.55); }
+.section--navy .btn--ghost:hover,
+.hero .btn--ghost:hover,
+.cta-band .btn--ghost:hover { background: #fff; color: var(--c-navy); border-color: #fff; }
+
+/* Cards --------------------------------------------------------- */
+.card {
+  background: var(--c-white); border: 1px solid var(--c-line);
+  border-radius: 0; padding: 30px; box-shadow: var(--shadow-sm);
+  transition: transform 0.18s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.card--hover:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); border-color: var(--c-blue); }
+
+.grid { display: grid; gap: 22px; }
+.grid-2 { grid-template-columns: repeat(2, 1fr); }
+.grid-3 { grid-template-columns: repeat(3, 1fr); }
+.grid-4 { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 900px) { .grid-3, .grid-4 { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 620px) { .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; } }
+
+/* Utility ------------------------------------------------------- */
+.pill {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 7px 14px; border-radius: 0; border: 1px solid var(--c-blue);
+  background: rgba(101, 152, 199, 0.12); color: var(--c-blue-600);
+  font-family: var(--font-poppins); font-weight: 600; font-size: 0.78rem;
+  letter-spacing: 0.08em; text-transform: uppercase;
+}
+.icon-badge {
+  width: 54px; height: 54px; border-radius: 0;
+  display: grid; place-items: center;
+  background: var(--c-navy); color: #8fb8de;
+  border-bottom: 3px solid var(--c-blue);
+  margin-bottom: 20px; flex: none;
+}
+.icon-badge svg { width: 26px; height: 26px; }
+
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.skip-link { position: absolute; left: -999px; top: 0; z-index: 100; background: var(--c-navy); color: #fff; padding: 12px 18px; }
+.skip-link:focus { left: 0; color: #fff; }
+:focus-visible { outline: 3px solid var(--c-blue); outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
