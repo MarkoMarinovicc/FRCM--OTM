@@ -7,7 +7,8 @@ import { IconPhone } from './icons';
 
 const nav = [
   { href: '/#frcm', label: 'Što je FRCM' },
-  { href: '/#prednosti', label: 'Prednosti' },
+  { href: '/#sustavi', label: 'Sustavi' },
+  { href: '/#radovi', label: 'Radovi' },
   { href: '/#proces', label: 'Proces' },
   { href: '/#obnova', label: 'Obnova' },
   { href: '/blog', label: 'Blog' },

@@ -11,8 +11,8 @@ export default function Footer() {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/images/logo-otm.png" alt={site.name} className="site-footer__logo" width={190} height={137} />
           <p className="site-footer__tag">
-            Konstrukcijsko ojačanje i potresna obnova zidanih kuća FRCM
-            sustavom. Sisak · Petrinja · Zagreb.
+            Protupotresno ojačanje zidanih kuća — FRCM, CRM, armirani torkret,
+            sidra od vlakana i injektiranje. Sisak · Petrinja · Zagreb.
           </p>
           <a className="site-footer__main" href={site.mainSiteUrl} target="_blank" rel="noopener">
             Glavna stranica tvrtke →
@@ -23,7 +23,8 @@ export default function Footer() {
           <h4>Navigacija</h4>
           <ul>
             <li><Link href="/#frcm">Što je FRCM</Link></li>
-            <li><Link href="/#prednosti">Prednosti</Link></li>
+            <li><Link href="/#sustavi">Sustavi ojačanja</Link></li>
+            <li><Link href="/#radovi">Naši radovi</Link></li>
             <li><Link href="/#proces">Proces ugradnje</Link></li>
             <li><Link href="/#obnova">Potresna obnova</Link></li>
             <li><Link href="/blog">Blog</Link></li>

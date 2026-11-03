@@ -139,6 +139,87 @@
 .compare tbody td:first-child { font-weight: 600; color: var(--c-ink); }
 .compare-wrap { overflow-x: auto; }
 
+/* Sustavi ojačanja ---------------------------------------------*/
+.system { display: flex; flex-direction: column; }
+.system .pill { align-self: flex-start; margin-bottom: 18px; }
+.system h3 { margin-bottom: 6px; }
+.system p { color: var(--c-muted); font-size: 0.97rem; }
+.system .system__full { color: var(--c-blue-600); font-size: 0.86rem; font-weight: 500; line-height: 1.45; margin-bottom: 14px; }
+.system .ticklist { margin: 0; gap: 9px; font-size: 0.93rem; }
+.system .ticklist svg { width: 18px; height: 18px; }
+.system__more {
+  margin-top: auto; padding-top: 22px; display: inline-flex; align-items: center; gap: 8px;
+  font-family: var(--font-poppins); font-weight: 600; font-size: 0.82rem; letter-spacing: 0.08em; text-transform: uppercase;
+}
+.system__more svg { width: 16px; height: 16px; }
+.system--cta { background: var(--c-navy); border-color: var(--c-navy); border-top: 4px solid var(--c-blue); }
+.system--cta .pill { color: #8fb8de; border-color: #8fb8de; background: rgba(143, 184, 222, 0.12); }
+.system--cta h3 { color: #fff; }
+.system--cta p { color: #b9cfe2; }
+.system__cta { margin-top: auto; align-self: flex-start; }
+.system--cta .ticklist { margin-bottom: 26px; }
+.system[id] { scroll-margin-top: 100px; }
+
+/* Numerirani koraci (sidra) -------------------------------------*/
+.numlist { list-style: none; counter-reset: n; margin: 26px 0 0; padding: 0; display: grid; gap: 14px; }
+.numlist li { counter-increment: n; display: grid; grid-template-columns: 34px 1fr; gap: 14px; align-items: start; }
+.numlist li::before {
+  content: counter(n); width: 34px; height: 34px; display: grid; place-items: center;
+  background: var(--c-navy); color: #fff; font-family: var(--font-syne); font-weight: 700; font-size: 0.95rem;
+}
+
+/* Par fotografija: velika + umetnuti detalj ---------------------*/
+.photo-pair { position: relative; margin: 0; padding-bottom: 56px; }
+.photo-pair__main { width: 82%; margin-left: auto; box-shadow: var(--shadow-md); }
+.photo-pair__detail {
+  position: absolute; left: 0; bottom: 0; width: 46%;
+  border: 6px solid var(--c-white); box-shadow: var(--shadow-lg);
+}
+
+/* Galerija s terena + uvećanje ---------------------------------*/
+.field-group + .field-group { margin-top: clamp(40px, 5vw, 64px); }
+#sidra .field-group { margin-top: clamp(48px, 6vw, 80px); }
+.field-group__title { display: flex; align-items: center; gap: 14px; margin-bottom: 6px; }
+.field-group__title::before { content: ''; width: 26px; height: 3px; background: var(--c-blue); flex: none; }
+.field-group__lead { color: var(--c-muted); max-width: 70ch; margin-bottom: 22px; }
+.field-group__more { margin: 34px 0 0; color: var(--c-muted); text-align: center; }
+.gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+@media (max-width: 900px) { .gallery { grid-template-columns: repeat(2, 1fr); gap: 14px; } }
+.shot {
+  margin: 0; display: flex; flex-direction: column;
+  background: var(--c-white); border: 1px solid var(--c-line); box-shadow: var(--shadow-sm);
+}
+.shot__btn {
+  position: relative; display: block; width: 100%; aspect-ratio: 4 / 5;
+  padding: 0; border: 0; overflow: hidden; cursor: zoom-in; background: var(--c-page-2);
+}
+.shot__btn img { object-fit: cover; transition: transform 0.35s ease; }
+.shot__btn:hover img { transform: scale(1.04); }
+.shot__num {
+  position: absolute; top: 0; left: 0; padding: 6px 10px;
+  background: var(--c-navy); color: #fff; font-family: var(--font-syne); font-weight: 700; font-size: 0.82rem;
+}
+.shot figcaption { padding: 12px 14px 14px; font-size: 0.88rem; line-height: 1.45; color: var(--c-text); }
+@media (max-width: 520px) { .shot figcaption { padding: 10px; font-size: 0.8rem; } }
+
+.lightbox { padding: 0; border: 0; background: transparent; max-width: 94vw; max-height: 94vh; overflow: visible; }
+.lightbox::backdrop { background: rgba(8, 18, 28, 0.94); }
+.lightbox__figure { margin: 0; display: flex; flex-direction: column; align-items: center; }
+.lightbox__img { width: auto; height: auto; max-width: 94vw; max-height: 82vh; box-shadow: var(--shadow-lg); }
+.lightbox__caption { margin-top: 12px; color: #d6e4f1; text-align: center; font-size: 0.95rem; }
+.lightbox__btn {
+  position: fixed; width: 48px; height: 48px; display: grid; place-items: center;
+  background: var(--c-navy); color: #fff; border: 1px solid rgba(143, 184, 222, 0.4); cursor: pointer;
+}
+.lightbox__btn:hover { background: var(--c-blue-600); }
+.lightbox__btn svg { width: 22px; height: 22px; }
+.lightbox__btn--close { top: 16px; right: 16px; }
+.lightbox__btn--prev, .lightbox__btn--next { top: 50%; transform: translateY(-50%); }
+.lightbox__btn--prev { left: 16px; }
+.lightbox__btn--prev svg { transform: rotate(180deg); }
+.lightbox__btn--next { right: 16px; }
+html:has(.lightbox[open]) { overflow: hidden; }
+
 /* CTA traka -----------------------------------------------------*/
 .cta-band {
   background: var(--c-navy); color: #fff; padding: clamp(36px, 5vw, 60px);

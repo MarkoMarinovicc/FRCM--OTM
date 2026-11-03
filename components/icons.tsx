@@ -50,6 +50,9 @@ export const IconPin = (p: SVGProps<SVGSVGElement>) => (
 export const IconArrow = (p: SVGProps<SVGSVGElement>) => (
   <svg {...base(p)}><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
 );
+export const IconClose = (p: SVGProps<SVGSVGElement>) => (
+  <svg {...base(p)}><path d="M6 6l12 12M18 6 6 18" /></svg>
+);
 export const IconBuilding = (p: SVGProps<SVGSVGElement>) => (
   <svg {...base(p)}><path d="M4 21V5l8-2 8 2v16" /><path d="M4 21h16" /><path d="M9 8h.01M15 8h.01M9 12h.01M15 12h.01M9 16h.01M15 16h.01" /></svg>
 );

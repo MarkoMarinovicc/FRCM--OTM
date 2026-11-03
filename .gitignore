@@ -6,3 +6,5 @@
 .DS_Store
 *.tsbuildinfo
 next-env.d.ts
+# Izvorne fotografije s mobitela (lica radnika, tuđi natpisi) — u repo idu samo obrađene u public/images/radovi/
+/fotografije-s-terena

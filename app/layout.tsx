@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import { Syne, Poppins } from 'next/font/google';
 import { site } from '@/lib/site';
+import { systems } from '@/lib/systems';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import './globals.css';
@@ -46,6 +47,12 @@ export const metadata: Metadata = {
     'Petrinja obnova',
     'ojačanje ziđa',
     'potresna otpornost',
+    'protupotresno ojačanje',
+    'CRM ojačanje',
+    'armirani torkret',
+    'torkretiranje',
+    'sidra od vlakana',
+    'injektiranje ziđa',
   ],
   alternates: { canonical: '/' },
   openGraph: {
@@ -97,21 +104,26 @@ const jsonLd = {
   areaServed: site.areaServed.map((name) => ({ '@type': 'City', name })),
   knowsAbout: [
     'FRCM ojačanje',
+    'CRM ojačanje',
+    'Armirani torkret',
+    'Sidra od vlakana',
+    'Injektiranje ziđa',
     'Potresna obnova',
     'Konstrukcijsko ojačanje ziđa',
     'Seizmičko ojačanje',
     'Samoobnova',
   ],
   sameAs: [site.social.facebook, site.social.instagram, site.social.linkedin, site.mainSiteUrl],
-  makesOffer: {
+  makesOffer: systems.map((s) => ({
     '@type': 'Offer',
     itemOffered: {
       '@type': 'Service',
-      name: 'FRCM konstrukcijsko ojačanje i potresna obnova',
-      serviceType: 'Konstrukcijsko ojačanje zidova FRCM sustavom',
+      name: s.name,
+      description: s.text,
+      serviceType: 'Protupotresno ojačanje konstrukcija',
       areaServed: 'Sisak, Zagreb, Petrinja, Hrvatska',
     },
-  },
+  })),
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

@@ -15,9 +15,9 @@ export const site = {
   // Glavni SEO naslov i opis (početna stranica)
   title: 'FRCM ojačanje zidova — potresna obnova kuća | Sisak i Zagreb',
   description:
-    'FRCM sustav za konstrukcijsko ojačanje i potresnu obnovu zidanih kuća. ' +
-    'Vrhunska tehnika obnove i samoobnove nakon potresa na području Siska i Zagreba. ' +
-    'Tanko, paropropusno, kompatibilno sa ziđem — bez rušenja.',
+    'FRCM ojačanje zidova i potresna obnova kuća u Sisku, Petrinji i Zagrebu. ' +
+    'Izvodimo i CRM, armirani torkret, sidra od vlakana i injektiranje ziđa — ' +
+    'prema projektu statičara, za obnovu i samoobnovu.',
 
   // Kontakt
   phonePrimary: '098 169 9568',
